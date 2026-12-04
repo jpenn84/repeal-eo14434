@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Repeal EO 14434</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="popup">
+    <header class="header">
+      <div class="title-group">
+        <img class="badge-icon" src="icons/icon48.png" alt="Repeal EO 14434 icon" width="36" height="36">
+        <div>
+          <h1>Repeal EO 14434</h1>
+          <p class="subtitle">For <code>.gov</code> websites</p>
+        </div>
+      </div>
+      <label class="switch" aria-label="Enable text substitution">
+        <input type="checkbox" id="enabled-toggle" checked>
+        <span class="slider"></span>
+      </label>
+    </header>
+
+    <section class="mapping">
+      <div class="mapping-row">
+        <span class="old-term">Super Intelligence</span>
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+        <span class="new-term">Artificial Intelligence</span>
+      </div>
+      <div class="mapping-row">
+        <span class="old-term">SI</span>
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+        <span class="new-term">AI</span>
+      </div>
+    </section>
+
+    <footer class="status" id="status-box" data-state="neutral">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span id="status-text">Checking current tab&hellip;</span>
+    </footer>
+  </main>
+
+  <script src="replacer.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
